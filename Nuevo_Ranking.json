@@ -1,0 +1,486 @@
+[
+    {
+        "nombre_pais": "\u00a0Hungr\u00eda",
+        "codigo_pais": "19",
+        "jugadores": [
+            {
+                "nombre_jugador": "S\u00e1ndor Kocsis",
+                "ranking_anterior": 11,
+                "ranking_actual": 1
+            },
+            {
+                "nombre_jugador": "Imre Schlosser",
+                "ranking_anterior": 36,
+                "ranking_actual": 5
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Alemania Federal",
+        "codigo_pais": "2",
+        "jugadores": [
+            {
+                "nombre_jugador": "Gerd M\u00fcller",
+                "ranking_anterior": 23,
+                "ranking_actual": 2
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Jap\u00f3n",
+        "codigo_pais": "26",
+        "jugadores": [
+            {
+                "nombre_jugador": "Kunishige Kamamoto",
+                "ranking_anterior": 12,
+                "ranking_actual": 3
+            },
+            {
+                "nombre_jugador": "Kazuyoshi Miura",
+                "ranking_anterior": 46,
+                "ranking_actual": 22
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Hungr\u00eda/\u00a0Espa\u00f1a",
+        "codigo_pais": "20",
+        "jugadores": [
+            {
+                "nombre_jugador": "Ferenc Pusk\u00e1s",
+                "ranking_anterior": 4,
+                "ranking_actual": 4
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Federaci\u00f3n Malaya/\u00a0Malasia",
+        "codigo_pais": "16",
+        "jugadores": [
+            {
+                "nombre_jugador": "Abdul Ghani Minhat",
+                "ranking_anterior": 34,
+                "ranking_actual": 6
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Brasil",
+        "codigo_pais": "8",
+        "jugadores": [
+            {
+                "nombre_jugador": "Pel\u00e9",
+                "ranking_anterior": 10,
+                "ranking_actual": 7
+            },
+            {
+                "nombre_jugador": "Rom\u00e1rio",
+                "ranking_anterior": 45,
+                "ranking_actual": 8
+            },
+            {
+                "nombre_jugador": "Ronaldo Nazario",
+                "ranking_anterior": 31,
+                "ranking_actual": 17
+            },
+            {
+                "nombre_jugador": "Neymar",
+                "ranking_anterior": 22,
+                "ranking_actual": 27
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Emiratos Arabes Unidos",
+        "codigo_pais": "13",
+        "jugadores": [
+            {
+                "nombre_jugador": "Ali Mabkhout",
+                "ranking_anterior": 7,
+                "ranking_actual": 9
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Kuwait",
+        "codigo_pais": "27",
+        "jugadores": [
+            {
+                "nombre_jugador": "Jasem Al-Huwaidi",
+                "ranking_anterior": 30,
+                "ranking_actual": 10
+            },
+            {
+                "nombre_jugador": "Bashar Abdullah",
+                "ranking_anterior": 13,
+                "ranking_actual": 33
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Ir\u00e1n",
+        "codigo_pais": "24",
+        "jugadores": [
+            {
+                "nombre_jugador": "Ali Daei",
+                "ranking_anterior": 2,
+                "ranking_actual": 11
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Zambia",
+        "codigo_pais": "39",
+        "jugadores": [
+            {
+                "nombre_jugador": "Godfrey Chitalu",
+                "ranking_anterior": 8,
+                "ranking_actual": 12
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Tailandia",
+        "codigo_pais": "36",
+        "jugadores": [
+            {
+                "nombre_jugador": "Piyapong Pue-on",
+                "ranking_anterior": 19,
+                "ranking_actual": 13
+            },
+            {
+                "nombre_jugador": "Kiatisuk Senamuang",
+                "ranking_anterior": 17,
+                "ranking_actual": 36
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0B\u00e9lgica",
+        "codigo_pais": "6",
+        "jugadores": [
+            {
+                "nombre_jugador": "Romelu Lukaku",
+                "ranking_anterior": 24,
+                "ranking_actual": 14
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Maldivas",
+        "codigo_pais": "30",
+        "jugadores": [
+            {
+                "nombre_jugador": "Ali Ashfaq",
+                "ranking_anterior": 39,
+                "ranking_actual": 15
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0India",
+        "codigo_pais": "21",
+        "jugadores": [
+            {
+                "nombre_jugador": "Sunil Chhetri",
+                "ranking_anterior": 6,
+                "ranking_actual": 16
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Indonesia",
+        "codigo_pais": "22",
+        "jugadores": [
+            {
+                "nombre_jugador": "Abdul Kadir",
+                "ranking_anterior": 20,
+                "ranking_actual": 18
+            },
+            {
+                "nombre_jugador": "Iswadi Idris",
+                "ranking_anterior": 48,
+                "ranking_actual": 31
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Malasia",
+        "codigo_pais": "28",
+        "jugadores": [
+            {
+                "nombre_jugador": "Mokhtar Dahari",
+                "ranking_anterior": 3,
+                "ranking_actual": 19
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Portugal",
+        "codigo_pais": "32",
+        "jugadores": [
+            {
+                "nombre_jugador": "Cristiano Ronaldo",
+                "ranking_anterior": 1,
+                "ranking_actual": 20
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Costa de Marfil",
+        "codigo_pais": "11",
+        "jugadores": [
+            {
+                "nombre_jugador": "Didier Drogba",
+                "ranking_anterior": 29,
+                "ranking_actual": 21
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Arabia Saudita",
+        "codigo_pais": "4",
+        "jugadores": [
+            {
+                "nombre_jugador": "Majed Abdullah",
+                "ranking_anterior": 15,
+                "ranking_actual": 23
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Trinidad y Tobago",
+        "codigo_pais": "37",
+        "jugadores": [
+            {
+                "nombre_jugador": "Stern John",
+                "ranking_anterior": 21,
+                "ranking_actual": 24
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Malawi",
+        "codigo_pais": "29",
+        "jugadores": [
+            {
+                "nombre_jugador": "Kinnah Phiri",
+                "ranking_anterior": 16,
+                "ranking_actual": 25
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Rep\u00fablica Checa",
+        "codigo_pais": "33",
+        "jugadores": [
+            {
+                "nombre_jugador": "Jan Koller",
+                "ranking_anterior": 47,
+                "ranking_actual": 26
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Espa\u00f1a",
+        "codigo_pais": "14",
+        "jugadores": [
+            {
+                "nombre_jugador": "David Villa",
+                "ranking_anterior": 37,
+                "ranking_actual": 28
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Polonia",
+        "codigo_pais": "31",
+        "jugadores": [
+            {
+                "nombre_jugador": "Robert Lewandowski",
+                "ranking_anterior": 14,
+                "ranking_actual": 29
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Irak",
+        "codigo_pais": "23",
+        "jugadores": [
+            {
+                "nombre_jugador": "Hussein Saeed",
+                "ranking_anterior": 9,
+                "ranking_actual": 30
+            },
+            {
+                "nombre_jugador": "Ahmed Radhi",
+                "ranking_anterior": 33,
+                "ranking_actual": 41
+            },
+            {
+                "nombre_jugador": "Younis Mahmoud",
+                "ranking_anterior": 42,
+                "ranking_actual": 49
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Honduras",
+        "codigo_pais": "18",
+        "jugadores": [
+            {
+                "nombre_jugador": "Carlos Pav\u00f3n",
+                "ranking_anterior": 40,
+                "ranking_actual": 32
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Singapur",
+        "codigo_pais": "34",
+        "jugadores": [
+            {
+                "nombre_jugador": "Fandi Ahmad",
+                "ranking_anterior": 49,
+                "ranking_actual": 34
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Alemania Oriental",
+        "codigo_pais": "3",
+        "jugadores": [
+            {
+                "nombre_jugador": "Joachim Streich",
+                "ranking_anterior": 50,
+                "ranking_actual": 35
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Alemania",
+        "codigo_pais": "1",
+        "jugadores": [
+            {
+                "nombre_jugador": "Miroslav Klose",
+                "ranking_anterior": 18,
+                "ranking_actual": 37
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Suecia",
+        "codigo_pais": "35",
+        "jugadores": [
+            {
+                "nombre_jugador": "Zlatan Ibrahimovi\u0107",
+                "ranking_anterior": 32,
+                "ranking_actual": 38
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Uruguay",
+        "codigo_pais": "38",
+        "jugadores": [
+            {
+                "nombre_jugador": "Luis Su\u00e1rez",
+                "ranking_anterior": 28,
+                "ranking_actual": 39
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Argentina",
+        "codigo_pais": "5",
+        "jugadores": [
+            {
+                "nombre_jugador": "Lionel Messi",
+                "ranking_anterior": 5,
+                "ranking_actual": 40
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Guatemala",
+        "codigo_pais": "17",
+        "jugadores": [
+            {
+                "nombre_jugador": "Carlos Ruiz Guti\u00e9rrez",
+                "ranking_anterior": 25,
+                "ranking_actual": 42
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Bosnia y Herzegovina",
+        "codigo_pais": "7",
+        "jugadores": [
+            {
+                "nombre_jugador": "Edin D\u017eeko",
+                "ranking_anterior": 35,
+                "ranking_actual": 43
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Camer\u00fan",
+        "codigo_pais": "9",
+        "jugadores": [
+            {
+                "nombre_jugador": "Samuel Eto'o",
+                "ranking_anterior": 44,
+                "ranking_actual": 44
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Irlanda",
+        "codigo_pais": "25",
+        "jugadores": [
+            {
+                "nombre_jugador": "Robbie Keane",
+                "ranking_anterior": 26,
+                "ranking_actual": 45
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Corea del Sur",
+        "codigo_pais": "10",
+        "jugadores": [
+            {
+                "nombre_jugador": "Cha Bum-Kun",
+                "ranking_anterior": 38,
+                "ranking_actual": 46
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Estados Unidos",
+        "codigo_pais": "15",
+        "jugadores": [
+            {
+                "nombre_jugador": "Clint Dempsey",
+                "ranking_anterior": 41,
+                "ranking_actual": 47
+            },
+            {
+                "nombre_jugador": "Landon Donovan",
+                "ranking_anterior": 43,
+                "ranking_actual": 50
+            }
+        ]
+    },
+    {
+        "nombre_pais": "\u00a0Egipto",
+        "codigo_pais": "12",
+        "jugadores": [
+            {
+                "nombre_jugador": "Hossam Hassan",
+                "ranking_anterior": 27,
+                "ranking_actual": 48
+            }
+        ]
+    }
+]
